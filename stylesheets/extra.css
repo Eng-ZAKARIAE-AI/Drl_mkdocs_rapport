@@ -1,0 +1,20 @@
+/* Style pour le menu de navigation MkDocs Material */
+
+/* Titres principaux (sections parentes) en GRAS */
+.md-nav__item--nested > .md-nav__link {
+    font-weight: bold;
+    text-transform: uppercase; /* Optionnel : pour renforcer l'aspect titre */
+}
+
+/* Éléments de sous-menu en ITALIQUE */
+.md-nav__item .md-nav__item .md-nav__link {
+    font-style: italic;
+}
+
+/* Garder les liens de premier niveau (non-imbriqués) en GRAS aussi */
+.md-nav__link[href*="index.md"],
+.md-nav__link[href*="apercu_video.md"],
+.md-nav__link[href*="pourquoi_deep_rl.md"],
+.md-nav__link[href*="fondations_rl.md"] {
+    font-weight: bold;
+}
